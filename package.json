@@ -60,7 +60,7 @@
       "brace-expansion@5": "^5.0.12",
       "braces": "^3.0.3",
       "browserslist": "^4.29.4",
-      "cross-spawn": "^7.0.6",
+      "cross-spawn": "^7.1.2",
       "glob@10": "^10.5.0",
       "js-yaml@4": "^4.3.2",
       "minimatch@9": "^9.0.9",
